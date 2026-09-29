@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://d2tp0ld1rsrjj"]
+
+[ext_resource type="Script" uid="uid://7xwxhegrm5vv" path="res://ui/menu.gd" id="1_bwjgb"]
+
+[node name="Menu" type="Control" unique_id=10945295]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bwjgb")
+
+[node name="Label" type="Label" parent="." unique_id=204939961]
+layout_mode = 0
+offset_left = 385.0
+offset_top = 10.0
+offset_right = 711.0
+offset_bottom = 64.0
+theme_override_font_sizes/font_size = 39
+text = "Mikis Adventures"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1636990814]
+layout_mode = 0
+offset_left = 474.0
+offset_top = 306.0
+offset_right = 620.0
+offset_bottom = 350.0
+theme_override_font_sizes/font_size = 26
+text = "Play"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

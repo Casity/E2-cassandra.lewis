@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dnlxf61jq6d31"]
+
+[ext_resource type="Script" uid="uid://cwrncy2qbrdlm" path="res://collectables/bear.gd" id="1_20g0e"]
+[ext_resource type="Texture2D" uid="uid://1u1k70h1g4rh" path="res://common/Bear.png" id="1_d45q4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5fjhv"]
+size = Vector2(83, 103)
+
+[node name="Bear" type="Node2D" unique_id=1338188066]
+script = ExtResource("1_20g0e")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1044075738]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1360920439]
+position = Vector2(-2.5, 3.5)
+shape = SubResource("RectangleShape2D_5fjhv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1270507030]
+texture = ExtResource("1_d45q4")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

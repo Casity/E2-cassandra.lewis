@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://bkwbk3yku4f8y"]
+
+[ext_resource type="Script" uid="uid://dvimabf4t1l17" path="res://world/world_text.gd" id="1_5h1n2"]
+
+[node name="WorldText" type="Control" unique_id=413081120]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5h1n2")
+
+[node name="Label4" type="Label" parent="." unique_id=1299163691]
+layout_mode = 0
+offset_left = 2158.0
+offset_top = 181.0
+offset_right = 2696.0
+offset_bottom = 300.0
+theme_override_font_sizes/font_size = 22
+text = "Hold a movment key
+ against a wall to cling to a it
+ jump to push up off the wall"
+
+[node name="PrincessText" type="Label" parent="." unique_id=890693371]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 0
+offset_right = 385.0
+offset_bottom = 134.0
+theme_override_font_sizes/font_size = 28
+text = "Bring me my 3 favorite toys"
+autowrap_mode = 3
+
+[node name="Button" type="Button" parent="PrincessText" unique_id=851575311]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 166.0
+offset_right = 259.0
+offset_bottom = 240.0
+text = "Deliver toys"
+
+[node name="MovementLabel" type="Label" parent="." unique_id=1861028593]
+layout_mode = 0
+offset_left = -788.0
+offset_top = 94.0
+offset_right = -382.0
+offset_bottom = 212.0
+theme_override_font_sizes/font_size = 28
+text = "W to jump
+A and D to move left and right"
+horizontal_alignment = 1
+
+[node name="WallJumpLabel" type="Label" parent="." unique_id=1753899891]
+layout_mode = 0
+offset_left = -2988.0
+offset_top = 579.0
+offset_right = -2450.0
+offset_bottom = 698.0
+theme_override_font_sizes/font_size = 22
+text = "Hold a movment key
+ against a wall to cling to a it
+ jump to push up off the wall"
+
+[connection signal="pressed" from="PrincessText/Button" to="." method="_on_button_pressed"]

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://h25xq336gwcp"]
+
+[ext_resource type="Texture2D" uid="uid://ddn4ke0tl42lb" path="res://common/Bat.png" id="1_lxvnn"]
+[ext_resource type="Script" uid="uid://d3yupq3fsyod4" path="res://collectables/bat.gd" id="1_ovhfg"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vdmms"]
+radius = 52.0
+height = 104.0
+
+[node name="Bat" type="Node2D" unique_id=353424186]
+script = ExtResource("1_ovhfg")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=34430337]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=785729441]
+position = Vector2(-2, 0)
+shape = SubResource("CapsuleShape2D_vdmms")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=562795648]
+texture = ExtResource("1_lxvnn")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
