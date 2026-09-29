@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://cmsau56ewgjes"]
 
-[ext_resource type="Texture2D" uid="uid://c3xaomyhqy4vo" path="res://common/BigDill.png" id="1_8sq4i"]
-[ext_resource type="Texture2D" uid="uid://1u1k70h1g4rh" path="res://common/Bear.png" id="2_640wx"]
-[ext_resource type="Texture2D" uid="uid://ddn4ke0tl42lb" path="res://common/Bat.png" id="3_a2258"]
-[ext_resource type="Texture2D" uid="uid://ctetbdapfbcrj" path="res://common/Ball.png" id="5_a2258"]
+[ext_resource type="Texture2D" uid="uid://c3xaomyhqy4vo" path="res://common/BigDill.png" id="1_7ihmi"]
+[ext_resource type="Texture2D" uid="uid://1u1k70h1g4rh" path="res://common/Bear.png" id="2_en2x2"]
+[ext_resource type="Texture2D" uid="uid://ddn4ke0tl42lb" path="res://common/Bat.png" id="3_1v5rv"]
+[ext_resource type="Texture2D" uid="uid://ctetbdapfbcrj" path="res://common/Ball.png" id="4_q43x7"]
 
 [node name="Hud" type="Control" unique_id=1384348239]
 layout_mode = 3
@@ -26,19 +26,19 @@ text = "Toys collected:"
 visible = false
 position = Vector2(317, 26)
 scale = Vector2(0.2734375, 0.3046875)
-texture = ExtResource("1_8sq4i")
+texture = ExtResource("1_7ihmi")
 
 [node name="Bear" type="Sprite2D" parent="." unique_id=1958894990]
 visible = false
 position = Vector2(271, 28.000004)
 scale = Vector2(0.36328134, 0.41015625)
-texture = ExtResource("2_640wx")
+texture = ExtResource("2_en2x2")
 
 [node name="Bat" type="Sprite2D" parent="." unique_id=1256502940]
 visible = false
 position = Vector2(214.00002, 28.000006)
 scale = Vector2(0.4296875, 0.4296875)
-texture = ExtResource("3_a2258")
+texture = ExtResource("3_1v5rv")
 
 [node name="balls_found" type="Label" parent="." unique_id=1774876664]
 layout_mode = 0
@@ -52,4 +52,4 @@ text = "X 0"
 [node name="Ball" type="Sprite2D" parent="." unique_id=19603713]
 position = Vector2(43, 104)
 scale = Vector2(0.42578125, 0.43359375)
-texture = ExtResource("5_a2258")
+texture = ExtResource("4_q43x7")

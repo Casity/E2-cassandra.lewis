@@ -25,7 +25,7 @@
 [ext_resource type="Texture2D" uid="uid://dqula0y00hxun" path="res://cat/catRun6.png" id="24_i4n5y"]
 [ext_resource type="Texture2D" uid="uid://c407gql7n4lmi" path="res://cat/wallslide.png" id="27_5xbpc"]
 [ext_resource type="Texture2D" uid="uid://c27w83tinboh6" path="res://cat/wallslide1.png" id="28_umlvo"]
-[ext_resource type="PackedScene" uid="uid://cmsau56ewgjes" path="res://cat/hud.tscn" id="29_umlvo"]
+[ext_resource type="PackedScene" uid="uid://cmsau56ewgjes" path="res://ui/hud.tscn" id="29_umlvo"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8jcmg"]
 radius = 55.0
