@@ -42,12 +42,10 @@ func _on_ball_picked_up():
 	$Cat/Camera2D/Hud/balls_found.text = str("X ", get_balls_collected(balls_collected))
 	
 
-
 func _on_dill_picked_up():
 	$Cat/Camera2D/Hud/BigDill.show()
 	toys_collected = add_toys(toys_collected)
 	
-
 
 func _on_bear_picked_up():
 	$Cat/Camera2D/Hud/Bear.show()
