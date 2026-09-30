@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c4ahfx0jptut8"]
 
-[ext_resource type="Script" uid="uid://dgvjr72e2ldj7" path="res://collectables/big_dill.gd" id="1_3x3pr"]
+[ext_resource type="Script" uid="uid://dgvjr72e2ldj7" path="res://collectibles/big_dill.gd" id="1_3x3pr"]
 [ext_resource type="Texture2D" uid="uid://c3xaomyhqy4vo" path="res://common/BigDill.png" id="1_xwxyg"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vdmms"]

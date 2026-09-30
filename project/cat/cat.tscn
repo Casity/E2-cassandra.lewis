@@ -169,7 +169,7 @@ offset_top = -583.0
 offset_right = -515.6001
 offset_bottom = -450.0
 
-[node name="CayoteTimer" type="Timer" parent="." unique_id=1642915670]
+[node name="CoyoteTimer" type="Timer" parent="." unique_id=1642915670]
 unique_name_in_owner = true
 wait_time = 0.4
 one_shot = true

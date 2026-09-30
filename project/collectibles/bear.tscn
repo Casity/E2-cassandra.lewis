@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dnlxf61jq6d31"]
 
-[ext_resource type="Script" uid="uid://cwrncy2qbrdlm" path="res://collectables/bear.gd" id="1_20g0e"]
+[ext_resource type="Script" uid="uid://cwrncy2qbrdlm" path="res://collectibles/bear.gd" id="1_20g0e"]
 [ext_resource type="Texture2D" uid="uid://1u1k70h1g4rh" path="res://common/Bear.png" id="1_d45q4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5fjhv"]

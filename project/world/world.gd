@@ -6,21 +6,21 @@ extends Node2D
 @onready var cat = $Cat
 @onready var world_text = $WorldText
 
-var balls_collected = 0
-var toys_collected = 0
+var balls_collected : int = 0
+var toys_collected : int = 0
 
 
 func _ready() -> void:
 	await get_tree().create_timer(0.5).timeout
 	for ball in get_tree().get_nodes_in_group("ball"):
-		ball.ball_picked_up.connect(_on_ball_picked_up)
-	dill.dill_picked_up.connect(_on_dill_picked_up)
-	bear.bear_picked_up.connect(_on_bear_picked_up)
-	bat.bat_picked_up.connect(_on_bat_picked_up)
-	world_text.toys_deliverd.connect(check_win_condition)
+		ball.picked_up.connect(_on_ball_picked_up)
+	dill.picked_up.connect(_on_dill_picked_up)
+	bear.picked_up.connect(_on_bear_picked_up)
+	bat.picked_up.connect(_on_bat_picked_up)
+	world_text.toys_deliverd.connect(_count_toys_delivered)
 
 
-func check_win_condition():
+func _count_toys_delivered():
 	match toys_collected:
 		0:
 			$WorldText/PrincessText.text = str("You brought me nothing! Leave and bring me my toys")
@@ -40,12 +40,12 @@ func get_balls_collected(balls: int) -> int:
 
 func _on_ball_picked_up():
 	$Cat/Camera2D/Hud/balls_found.text = str("X ", get_balls_collected(balls_collected))
-	
+
 
 func _on_dill_picked_up():
 	$Cat/Camera2D/Hud/BigDill.show()
 	toys_collected = add_toys(toys_collected)
-	
+
 
 func _on_bear_picked_up():
 	$Cat/Camera2D/Hud/Bear.show()

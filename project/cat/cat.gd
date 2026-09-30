@@ -1,14 +1,14 @@
 extends CharacterBody2D
 
-const GRAVITY = 500
-const WALL_GRAVITY = 50
-const SPEED = 300.0
-const JUMP_VELOCITY = -400.0
-const WALL_PUSH = 200
-const ACCELERATION = 5
-const FRICTION = 40
+const GRAVITY : float = 500.0
+const WALL_GRAVITY : float = 50.0
+const SPEED : float = 300.0
+const JUMP_VELOCITY : float = -400.0
+const WALL_PUSH : float = 200.0
+const ACCELERATE :float = 5.0
+const FRICTION :float = 40.0
 
-@onready var cayote_timer = %CayoteTimer
+@onready var coyote_timer = %CoyoteTimer
 @onready var wall_timer = %WallTimer
 
 var is_sliding = false
@@ -24,7 +24,7 @@ func _physics_process(delta: float) -> void:
 		if is_on_floor():
 			acceleration(direction)
 		else: 
-			velocity.x = move_toward(velocity.x, direction.x * SPEED, ACCELERATION)
+			velocity.x = move_toward(velocity.x, direction.x * SPEED, ACCELERATE)
 		$AnimatedSprite2D.play("run")
 	elif not wall_jump :
 		velocity.x = move_toward(velocity.x,0, FRICTION)
@@ -40,11 +40,11 @@ func _physics_process(delta: float) -> void:
 	if was_on_wall and !is_on_wall_only():
 		wall_timer.start()
 	if was_on_floor and !is_on_floor():
-		cayote_timer.start()
+		coyote_timer.start()
 
 
 func acceleration(direction: Vector2) -> void:
-	velocity.x = move_toward(velocity.x, direction.x * SPEED, ACCELERATION)
+	velocity.x = move_toward(velocity.x, direction.x * SPEED, ACCELERATE)
 
 
 func get_direction() -> Vector2:
@@ -55,7 +55,7 @@ func get_direction() -> Vector2:
 	
 func jump() -> bool:
 	if Input.is_action_just_pressed("jump"):
-		if is_on_floor() or (!cayote_timer.is_stopped() and velocity.y >=0):
+		if is_on_floor() or (!coyote_timer.is_stopped() and velocity.y >=0):
 			velocity.y = JUMP_VELOCITY
 			return false
 		if is_on_wall_only() or !wall_timer.is_stopped():

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://h25xq336gwcp"]
 
 [ext_resource type="Texture2D" uid="uid://ddn4ke0tl42lb" path="res://common/Bat.png" id="1_lxvnn"]
-[ext_resource type="Script" uid="uid://d3yupq3fsyod4" path="res://collectables/bat.gd" id="1_ovhfg"]
+[ext_resource type="Script" uid="uid://d3yupq3fsyod4" path="res://collectibles/bat.gd" id="1_ovhfg"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vdmms"]
 radius = 52.0
