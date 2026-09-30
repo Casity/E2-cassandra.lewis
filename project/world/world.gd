@@ -50,13 +50,11 @@ func _on_dill_picked_up():
 func _on_bear_picked_up():
 	$Cat/Camera2D/Hud/Bear.show()
 	toys_collected = add_toys(toys_collected)
-	
 
 
 func _on_bat_picked_up():
 	$Cat/Camera2D/Hud/Bat.show()
 	toys_collected = add_toys(toys_collected)
-	
 
 
 func add_toys(toy) -> int:
