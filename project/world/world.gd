@@ -1,10 +1,10 @@
 extends Node2D
 
-@onready var dill = $BigDill
-@onready var bear = $Bear
-@onready var bat = $Bat
-@onready var cat = $Cat
-@onready var world_text = $WorldText
+@onready var dill := $BigDill
+@onready var bear := $Bear
+@onready var bat := $Bat
+@onready var cat := $Cat
+@onready var world_text := $WorldText
 
 var balls_collected : int = 0
 var toys_collected : int = 0

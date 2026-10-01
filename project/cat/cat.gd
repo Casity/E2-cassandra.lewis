@@ -8,8 +8,8 @@ const WALL_PUSH : float = 200.0
 const ACCELERATE :float = 5.0
 const FRICTION :float = 40.0
 
-@onready var coyote_timer = %CoyoteTimer
-@onready var wall_timer = %WallTimer
+@onready var coyote_timer : Timer = %CoyoteTimer
+@onready var wall_timer : Timer = %WallTimer
 
 var is_sliding = false
 
