@@ -9,7 +9,7 @@ This is a 2d platforming game where you have to collect all of princess Miki's t
 - Jump while clinging to a wall to wall jump
 
 
-## First Part Assests
+## First Party Assests
 
 - Images 
 
@@ -19,3 +19,16 @@ This is a 2d platforming game where you have to collect all of princess Miki's t
 
 - Tile maps
 
+## Third Party Assests
+
+- Font is "Matcha World" by Khurasan™ (Syafrizal), released for free
+  personal and commercial use. Source:
+  https://www.dafont.com/matcha-world.font
+
+ - Smoke Particles created by Kenney, released under the Creative Commons
+  CC0 1.0 Universal license. Source:
+  https://kenney.nl/assets/smoke-particles
+
+- Images are from "Abstract Platformer," created by Kenney in 2016,
+  released under the Creative Commons CC0 1.0 Universal license. Source:
+  https://kenney.nl/assets/abstract-platformer

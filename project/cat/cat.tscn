@@ -24,8 +24,12 @@
 [ext_resource type="Texture2D" uid="uid://q5selqb860m5" path="res://cat/catRun5.png" id="23_u8k80"]
 [ext_resource type="Texture2D" uid="uid://dqula0y00hxun" path="res://cat/catRun6.png" id="24_i4n5y"]
 [ext_resource type="Texture2D" uid="uid://c407gql7n4lmi" path="res://cat/wallslide.png" id="27_5xbpc"]
+[ext_resource type="Texture2D" uid="uid://cx323jqh77igt" path="res://cat/whitePuff00.png" id="27_34aqg"]
+[ext_resource type="Texture2D" uid="uid://dqsucql72yljl" path="res://cat/whitePuff01.png" id="28_tx6lp"]
 [ext_resource type="Texture2D" uid="uid://c27w83tinboh6" path="res://cat/wallslide1.png" id="28_umlvo"]
+[ext_resource type="Texture2D" uid="uid://dtty4dwfmpudf" path="res://cat/whitePuff02.png" id="29_66v68"]
 [ext_resource type="PackedScene" uid="uid://cmsau56ewgjes" path="res://ui/hud.tscn" id="29_umlvo"]
+[ext_resource type="Texture2D" uid="uid://dvgc3qa1qeq0x" path="res://cat/whitePuff03.png" id="30_jgnyw"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8jcmg"]
 radius = 55.0
@@ -139,6 +143,31 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_vdmms"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"none",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_34aqg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_tx6lp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_66v68")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_jgnyw")
+}],
+"loop": 1,
+"name": &"slide",
+"speed": 5.0
+}]
+
 [node name="Cat" type="CharacterBody2D" unique_id=2040241740]
 script = ExtResource("1_ush6j")
 
@@ -178,3 +207,10 @@ one_shot = true
 unique_name_in_owner = true
 wait_time = 0.4
 one_shot = true
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." unique_id=987993071]
+modulate = Color(1, 1, 1, 0.54901963)
+position = Vector2(-6, -21)
+scale = Vector2(0.3753623, 0.30748662)
+sprite_frames = SubResource("SpriteFrames_vdmms")
+animation = &"none"

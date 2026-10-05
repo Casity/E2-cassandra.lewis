@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://cfa2s56ce3ahc"]
 
 [ext_resource type="Script" uid="uid://bgse4toxs58ec" path="res://ui/win_screen.gd" id="1_7dp3f"]
+[ext_resource type="Texture2D" uid="uid://b1a0xdwlcvy4g" path="res://ui/WhiteBackground.png" id="2_n3yoe"]
 [ext_resource type="Texture2D" uid="uid://bkadd78cir678" path="res://common/princessMiki.png" id="2_wex7o"]
+[ext_resource type="FontFile" uid="uid://b3k67bh4g4xwb" path="res://ui/Matcha World.otf" id="3_4u5tt"]
 
 [sub_resource type="Animation" id="Animation_n3yoe"]
 length = 0.001
@@ -73,35 +75,34 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_7dp3f")
 
+[node name="TestBackground2" type="Sprite2D" parent="." unique_id=1336067527]
+position = Vector2(603, 274.49994)
+scale = Vector2(0.2407258, 0.3104333)
+texture = ExtResource("2_n3yoe")
+
 [node name="Win" type="Label" parent="." unique_id=489847832]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.49300003
-anchor_top = -0.009000001
-anchor_right = 0.49300003
-anchor_bottom = -0.009000001
-offset_left = -98.936035
-offset_top = 7.8320003
-offset_right = 108.063965
-offset_bottom = 123.832
-theme_override_font_sizes/font_size = 32
+anchor_right = 1.0
+anchor_bottom = 0.97800004
+offset_left = 405.0
+offset_top = -43.0
+offset_right = -415.0
+offset_bottom = -560.744
+theme_override_colors/font_color = Color(0.00069389754, 0.00069389766, 0.0006938976, 1)
+theme_override_fonts/font = ExtResource("3_4u5tt")
+theme_override_font_sizes/font_size = 69
 text = "You Win"
 horizontal_alignment = 1
 
-[node name="Replay" type="Button" parent="." unique_id=557158854]
-layout_mode = 0
-offset_left = 518.0
-offset_top = 462.0
-offset_right = 618.0
-offset_bottom = 493.0
-text = "Replay level"
-
 [node name="Menu" type="Button" parent="." unique_id=1762455165]
 layout_mode = 0
-offset_left = 534.0
-offset_top = 399.0
-offset_right = 587.0
-offset_bottom = 430.0
+offset_left = 497.0
+offset_top = 548.0
+offset_right = 669.0
+offset_bottom = 612.0
+theme_override_fonts/font = ExtResource("3_4u5tt")
+theme_override_font_sizes/font_size = 52
 text = "Menu"
 
 [node name="PrincessMiki" type="Sprite2D" parent="." unique_id=2118934303]
@@ -112,5 +113,16 @@ texture = ExtResource("2_wex7o")
 libraries/ = SubResource("AnimationLibrary_psil3")
 autoplay = &"spin"
 
-[connection signal="pressed" from="Replay" to="." method="_on_replay_pressed"]
+[node name="FinalNumberOfBalls" type="Label" parent="." unique_id=821517830]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 340.0
+offset_top = 362.0
+offset_right = 664.0
+offset_bottom = 397.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_4u5tt")
+theme_override_font_sizes/font_size = 32
+text = "Balls Collected: "
+
 [connection signal="pressed" from="Menu" to="." method="_on_menu_pressed"]

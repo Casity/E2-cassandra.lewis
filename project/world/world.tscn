@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://dwiu6dqt1ldvn" path="res://collectibles/ball.tscn" id="9_fyhu2"]
 [ext_resource type="Texture2D" uid="uid://bkadd78cir678" path="res://common/princessMiki.png" id="10_fyhu2"]
 [ext_resource type="PackedScene" uid="uid://bkwbk3yku4f8y" path="res://world/world_text.tscn" id="11_ov2xu"]
+[ext_resource type="PackedScene" uid="uid://cfa2s56ce3ahc" path="res://ui/win_screen.tscn" id="12_mad0u"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sc4t8"]
 texture = ExtResource("5_fn3g3")
@@ -486,3 +487,16 @@ process_callback = 0
 wait_time = 0.126
 one_shot = true
 autostart = true
+
+[node name="WinScreen" parent="." unique_id=1963672662 instance=ExtResource("12_mad0u")]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = -6.999939
+offset_top = -204.0
+offset_right = -6.999939
+offset_bottom = -204.0
+grow_horizontal = 1
+grow_vertical = 1

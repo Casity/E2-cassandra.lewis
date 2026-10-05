@@ -4,7 +4,8 @@ extends Node2D
 @onready var bear := $Bear
 @onready var bat := $Bat
 @onready var cat := $Cat
-@onready var world_text := $WorldText
+@onready var world_text : Control = $WorldText
+@onready var win_screen : Control = %WinScreen
 
 var balls_collected : int = 0
 var toys_collected : int = 0
@@ -29,7 +30,8 @@ func _count_toys_delivered():
 		2:
 			$WorldText/PrincessText.text = str("Can you count this is 2! Come back with the other toy")
 		3:
-			get_tree().change_scene_to_file.call_deferred("res://ui/win_screen.tscn")
+			win_screen.show()
+			%WinScreen/FinalNumberOfBalls.text = str("Balls Collected: ",balls_collected )
 
 
 func get_balls_collected(balls: int) -> int:

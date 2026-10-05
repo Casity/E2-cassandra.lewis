@@ -23,6 +23,7 @@ func _physics_process(delta: float) -> void:
 	if direction != Vector2.ZERO and not wall_jump:
 		if is_on_floor():
 			acceleration(direction)
+			#floor_slide()
 		else: 
 			velocity.x = move_toward(velocity.x, direction.x * SPEED, ACCELERATE)
 		$AnimatedSprite2D.play("run")
@@ -78,3 +79,12 @@ func wall_slide(delta) -> void:
 	if is_sliding:
 		velocity.y += (WALL_GRAVITY * delta)
 		velocity.y = min(velocity.y, WALL_GRAVITY)
+		
+		
+func floor_slide():
+	var direction = get_direction()
+	if direction != Vector2.ZERO and velocity != Vector2.ZERO:
+		if direction.dot(velocity) < 0:
+			$AnimatedSprite2D2.play("slide")
+	else:
+		$AnimatedSprite2D2.play("none")
