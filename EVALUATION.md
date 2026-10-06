@@ -3,7 +3,7 @@ Project by Cassandra lewis
 
 ## This increment includes the following user stories
 - #### As a platforming game enthusiast, I want a juicy gameplay experience.
-  The way I incremented juice was to add smoke to the character when they slide.
+  The way I incremented juice, was to add smoke to the character when they slide.
 
 -   As a game enthusiast, I want game content that reinforces the theme of the game.
 
