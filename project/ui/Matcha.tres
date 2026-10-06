@@ -1,0 +1,6 @@
+[gd_resource type="Theme" format=3 uid="uid://bpm21rb4npcnl"]
+
+[ext_resource type="FontFile" uid="uid://b3k67bh4g4xwb" path="res://ui/Matcha World.otf" id="1_twvn1"]
+
+[resource]
+default_font = ExtResource("1_twvn1")

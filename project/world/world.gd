@@ -32,6 +32,7 @@ func _count_toys_delivered():
 		3:
 			win_screen.show()
 			%WinScreen/FinalNumberOfBalls.text = str("Balls Collected: ",balls_collected )
+			cat.is_level_playing = false
 
 
 func get_balls_collected(balls: int) -> int:

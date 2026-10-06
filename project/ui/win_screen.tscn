@@ -85,10 +85,10 @@ layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 0.97800004
-offset_left = 405.0
-offset_top = -43.0
-offset_right = -415.0
-offset_bottom = -560.744
+offset_left = 411.0
+offset_top = -8.0
+offset_right = -409.0
+offset_bottom = -525.744
 theme_override_colors/font_color = Color(0.00069389754, 0.00069389766, 0.0006938976, 1)
 theme_override_fonts/font = ExtResource("3_4u5tt")
 theme_override_font_sizes/font_size = 69
@@ -97,10 +97,10 @@ horizontal_alignment = 1
 
 [node name="Menu" type="Button" parent="." unique_id=1762455165]
 layout_mode = 0
-offset_left = 497.0
-offset_top = 548.0
-offset_right = 669.0
-offset_bottom = 612.0
+offset_left = 494.0
+offset_top = 525.0
+offset_right = 666.0
+offset_bottom = 589.0
 theme_override_fonts/font = ExtResource("3_4u5tt")
 theme_override_font_sizes/font_size = 52
 text = "Menu"
@@ -124,5 +124,8 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_4u5tt")
 theme_override_font_sizes/font_size = 32
 text = "Balls Collected: "
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=949861811]
+position = Vector2(601, 292)
 
 [connection signal="pressed" from="Menu" to="." method="_on_menu_pressed"]

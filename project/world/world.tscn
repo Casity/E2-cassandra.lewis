@@ -273,13 +273,13 @@ tile_map_data = PackedByteArray("AAAWAA4AAwADAAAAAAAVAA4AAwADAAAAAAAUAA4AAwADAAA
 tile_set = SubResource("TileSet_8jcmg")
 
 [node name="BigDill" parent="." unique_id=810591932 instance=ExtResource("6_ai45w")]
-position = Vector2(2872, 1751)
+position = Vector2(1227, 94)
 
 [node name="Bat" parent="." unique_id=353424186 instance=ExtResource("7_4papg")]
-position = Vector2(2853, -1310)
+position = Vector2(1379, 118)
 
 [node name="Bear" parent="." unique_id=1338188066 instance=ExtResource("8_fyhu2")]
-position = Vector2(-1694, -967)
+position = Vector2(222, 100)
 
 [node name="Ball" parent="." unique_id=1011577739 instance=ExtResource("9_fyhu2")]
 position = Vector2(751, 131)
@@ -398,12 +398,6 @@ position = Vector2(-1550, 1527)
 [node name="Ball39" parent="." unique_id=1626945343 instance=ExtResource("9_fyhu2")]
 position = Vector2(-1386, 1616)
 
-[node name="WorldText" parent="." unique_id=413081120 instance=ExtResource("11_ov2xu")]
-offset_left = 765.0
-offset_top = -163.0
-offset_right = 1143.0
-offset_bottom = -32.0
-
 [node name="Ball40" parent="." unique_id=1237614448 instance=ExtResource("9_fyhu2")]
 position = Vector2(-1434, 493)
 
@@ -487,6 +481,12 @@ process_callback = 0
 wait_time = 0.126
 one_shot = true
 autostart = true
+
+[node name="WorldText" parent="." unique_id=413081120 instance=ExtResource("11_ov2xu")]
+offset_left = 765.0
+offset_top = -163.0
+offset_right = 1143.0
+offset_bottom = -32.0
 
 [node name="WinScreen" parent="." unique_id=1963672662 instance=ExtResource("12_mad0u")]
 unique_name_in_owner = true

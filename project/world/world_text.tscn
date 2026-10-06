@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bkwbk3yku4f8y"]
 
 [ext_resource type="Script" uid="uid://dvimabf4t1l17" path="res://world/world_text.gd" id="1_5h1n2"]
+[ext_resource type="Theme" uid="uid://bpm21rb4npcnl" path="res://ui/Matcha.tres" id="1_wgl85"]
 
 [node name="WorldText" type="Control" unique_id=413081120]
 layout_mode = 3
@@ -9,6 +10,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_wgl85")
 script = ExtResource("1_5h1n2")
 
 [node name="Label4" type="Label" parent="." unique_id=1299163691]
@@ -27,6 +29,7 @@ custom_minimum_size = Vector2(200, 0)
 layout_mode = 0
 offset_right = 385.0
 offset_bottom = 134.0
+theme = ExtResource("1_wgl85")
 theme_override_font_sizes/font_size = 28
 text = "Bring me my 3 favorite toys"
 autowrap_mode = 3
@@ -41,9 +44,9 @@ text = "Deliver toys"
 
 [node name="MovementLabel" type="Label" parent="." unique_id=1861028593]
 layout_mode = 0
-offset_left = -788.0
+offset_left = -857.0
 offset_top = 94.0
-offset_right = -382.0
+offset_right = -309.0
 offset_bottom = 212.0
 theme_override_font_sizes/font_size = 28
 text = "W to jump
