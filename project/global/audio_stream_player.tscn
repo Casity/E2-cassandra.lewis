@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c465oj00pnur1"]
+
+[ext_resource type="AudioStream" uid="uid://de35g2x65ugjo" path="res://global/sleepyMiki_001.ogg" id="1_5gvh2"]
+[ext_resource type="Script" uid="uid://d4kljfhu73p2n" path="res://global/audio_stream_player.gd" id="2_2mbx7"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" unique_id=607242386]
+stream = ExtResource("1_5gvh2")
+parameters/looping = true
+script = ExtResource("2_2mbx7")

@@ -11,13 +11,15 @@ This is a 2d platforming game where you have to collect all of princess Miki's t
 
 ## First Party Assests
 
-- Images 
+- TileMaps
 
 - princess miki (my roomates cat)
 
 - TwilightBackground.png
 
 - Tile maps
+
+- meow.wav
 
 ## Third Party Assests
 
@@ -29,6 +31,12 @@ This is a 2d platforming game where you have to collect all of princess Miki's t
   CC0 1.0 Universal license. Source:
   https://kenney.nl/assets/smoke-particles
 
-- Images are from "Abstract Platformer," created by Kenney in 2016,
+- signSmall.png from "Abstract Platformer," created by Kenney in 2016,
   released under the Creative Commons CC0 1.0 Universal license. Source:
   https://kenney.nl/assets/abstract-platformer
+
+- ballPickUp.wav made from "Cork.wav" Copyright © 2014
+FrankyBoomer, CC0 1.0: Public Domain Dedication. Source: https://freesound.org/people/FrankyBoomer/sounds/259664/
+
+- toyPickUp.wav made from "Squeeky ball Toy_10.L.wav" Copyright © 2007
+AGFX, CC-BY 4.0: Attribution. Source: https://freesound.org/people/AGFX/sounds/42941/

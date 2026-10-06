@@ -25,10 +25,13 @@ func _count_toys_delivered():
 	match toys_collected:
 		0:
 			$WorldText/PrincessText.text = str("You brought me nothing! Leave and bring me my toys")
+			$MeowAudio.play()
 		1: 
 			$WorldText/PrincessText.text = str("This is only one toy! Bring me 2 more toys")
+			$MeowAudio.play()
 		2:
 			$WorldText/PrincessText.text = str("Can you count this is 2! Come back with the other toy")
+			$MeowAudio.play()
 		3:
 			win_screen.show()
 			%WinScreen/FinalNumberOfBalls.text = str("Balls Collected: ",balls_collected )
@@ -42,20 +45,24 @@ func get_balls_collected(balls: int) -> int:
 
 
 func _on_ball_picked_up():
+	$BallAudio.play()
 	$Cat/Camera2D/Hud/balls_found.text = str("X ", get_balls_collected(balls_collected))
 
 
 func _on_dill_picked_up():
+	$ToyAudio.play()
 	$Cat/Camera2D/Hud/BigDill.show()
 	toys_collected = add_toys(toys_collected)
 
 
 func _on_bear_picked_up():
+	$ToyAudio.play()
 	$Cat/Camera2D/Hud/Bear.show()
 	toys_collected = add_toys(toys_collected)
 
 
 func _on_bat_picked_up():
+	$ToyAudio.play()
 	$Cat/Camera2D/Hud/Bat.show()
 	toys_collected = add_toys(toys_collected)
 

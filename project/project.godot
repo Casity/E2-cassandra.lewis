@@ -15,6 +15,10 @@ run/main_scene="uid://d2tp0ld1rsrjj"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+AudioStreamPlayerGlobal="*uid://c465oj00pnur1"
+
 [display]
 
 window/stretch/mode="canvas_items"

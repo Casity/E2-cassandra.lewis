@@ -55,13 +55,32 @@ horizontal_alignment = 1
 
 [node name="WallJumpLabel" type="Label" parent="." unique_id=1753899891]
 layout_mode = 0
-offset_left = -2988.0
+offset_left = -3055.0
 offset_top = 579.0
-offset_right = -2450.0
+offset_right = -2517.0
 offset_bottom = 698.0
 theme_override_font_sizes/font_size = 22
 text = "Hold a movment key
  against a wall to cling to a it
  jump to push up off the wall"
+
+[node name="Sign1" type="Label" parent="." unique_id=1688250933]
+layout_mode = 0
+offset_left = -2250.0
+offset_top = 590.0
+offset_right = -1500.0
+offset_bottom = 820.0
+theme = ExtResource("1_wgl85")
+theme_override_font_sizes/font_size = 19
+text = "Midnight Town"
+
+[node name="Label" type="Label" parent="." unique_id=2080120645]
+layout_mode = 0
+offset_left = 1224.0
+offset_top = 203.0
+offset_right = 1470.0
+offset_bottom = 306.0
+theme_override_font_sizes/font_size = 19
+text = "Sunny Ville"
 
 [connection signal="pressed" from="PrincessText/Button" to="." method="_on_button_pressed"]
