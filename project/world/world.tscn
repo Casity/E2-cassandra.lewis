@@ -288,13 +288,13 @@ tile_map_data = PackedByteArray("AAAWAA4AAwADAAAAAAAVAA4AAwADAAAAAAAUAA4AAwADAAA
 tile_set = SubResource("TileSet_8jcmg")
 
 [node name="BigDill" parent="." unique_id=810591932 instance=ExtResource("6_ai45w")]
-position = Vector2(1208, 96)
+position = Vector2(2879, 1738)
 
 [node name="Bat" parent="." unique_id=353424186 instance=ExtResource("7_4papg")]
-position = Vector2(1379, 118)
+position = Vector2(2841, -1316)
 
 [node name="Bear" parent="." unique_id=1338188066 instance=ExtResource("8_fyhu2")]
-position = Vector2(222, 100)
+position = Vector2(-1717, -383)
 
 [node name="Ball" parent="." unique_id=1011577739 instance=ExtResource("9_fyhu2")]
 position = Vector2(751, 131)

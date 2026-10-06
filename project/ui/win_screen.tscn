@@ -5,67 +5,6 @@
 [ext_resource type="Texture2D" uid="uid://bkadd78cir678" path="res://common/princessMiki.png" id="2_wex7o"]
 [ext_resource type="FontFile" uid="uid://b3k67bh4g4xwb" path="res://ui/Matcha World.otf" id="3_4u5tt"]
 
-[sub_resource type="Animation" id="Animation_n3yoe"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("PrincessMiki:rotation")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [0.0]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("PrincessMiki:position")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(568, 261)]
-}
-
-[sub_resource type="Animation" id="Animation_4u5tt"]
-resource_name = "spin"
-length = 3.3
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("PrincessMiki:rotation")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 3.2),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [0.0, 6.283185307179586]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("PrincessMiki:position")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0.06666667, 1.7333333, 3.2),
-"transitions": PackedFloat32Array(1, 1, 1),
-"update": 0,
-"values": [Vector2(568, 261), Vector2(568, 170), Vector2(568, 261)]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_psil3"]
-_data = {
-&"RESET": SubResource("Animation_n3yoe"),
-&"spin": SubResource("Animation_4u5tt")
-}
-
 [node name="WinScreen" type="Control" unique_id=1963672662]
 layout_mode = 3
 anchors_preset = 15
@@ -108,10 +47,6 @@ text = "Menu"
 [node name="PrincessMiki" type="Sprite2D" parent="." unique_id=2118934303]
 position = Vector2(568, 261)
 texture = ExtResource("2_wex7o")
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1194518355]
-libraries/ = SubResource("AnimationLibrary_psil3")
-autoplay = &"spin"
 
 [node name="FinalNumberOfBalls" type="Label" parent="." unique_id=821517830]
 unique_name_in_owner = true
