@@ -1,6 +1,6 @@
 extends AudioStreamPlayer
 
-const LEVELMUSIC = preload("res://global/sleepyMiki_001.ogg")
+const Music = preload("res://global/sleepyMiki_001.ogg")
 
 
 func play_music(music: AudioStream, volume = -5.0):
@@ -10,4 +10,4 @@ func play_music(music: AudioStream, volume = -5.0):
 	
 	
 func play_level_music():
-	play_music(LEVELMUSIC)
+	play_music(Music)
